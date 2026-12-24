@@ -67,4 +67,6 @@ import { syncAcousticsWithVisuals, downloadStandaloneHtml } from './libs/double-
 ```
 
 
-> **Terms of Service:** By using, cloning, or referencing this repository, you agree to [TERMS_OF_SERVICE.md](./TERMS_OF_SERVICE.md).
+## License & Terms
+
+This repository is licensed under [LICENSE](./LICENSE). Complementary ethos and conduct notes are in [TERMS_OF_SERVICE.md](./TERMS_OF_SERVICE.md). `LICENSE` governs all legal rights.
